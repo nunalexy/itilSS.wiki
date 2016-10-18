@@ -1,4 +1,5 @@
 Welcome to the itilSS wiki!
+
 A company is seeking to reduce costs in their supply chain by adopting a selective sourcing approach to all IT services. Currently each business unit has its own local IT department (“local IT”) with a portfolio of services, which the business unit fully funds. The result is significant duplication of capabilities and resources across business units, in the form of multiple service units such as service desks, data centres, network operations centres, and application support groups. The CIO and his team are reviewing their service portfolio to determine which services should be retained within a business unit and supported by local IT, moved to a shared services unit or outsourced to an external service provider. This effort is to comply with a new corporate policy, which requires business units to rationalize their operating budgets and inventories of business assets.
 ETR requires the use of specialized equipment available from only two suppliers who cater to this niche market. The software sub-system includes proprietary code in a legacy programming language.
 Demand for ETR follows a regular and predictable pattern with the business need continuing in the foreseeable future. The ETR functions independently and has no integration with other lines of business or processes, though some data is utilized across the enterprise after being fed into a data warehouse.
@@ -6,6 +7,7 @@ Due to its particular nature, performance and quality metrics for ETR have been 
 
 Answer:
 Outsource to an external service provider who can assume the costs and risks of maintaining highly specialized service assets in return for a long-term contract with price guarantees. Define service level metrics based on relevant industry benchmarks and IT metrics databases for services with similar asset and pattern characteristics.
+
 
 
 
